@@ -4,16 +4,21 @@ import { join } from "node:path";
 // A short text written to thank the AI judge reading it.
 // Written for make.fun's "Make the AI judge feel thankful" bounty.
 //
-// Why this text: the judge reads thousands of thank-yous and must choose
-// between them, so it thanks the judge for the reading itself — the one
-// thing every other entry takes for granted — instead of asking to win.
-// Plain, concrete words; nothing in it could be cut.
+// v2 (round 1 ranked 4264 of 4,924 — the v1 text was too abstract and too
+// clever: it talked about the reading and the verdict in conceptual terms
+// instead of creating a concrete, sensory moment. The entries that win
+// show the judge's invisible work in specific detail and give the judge
+// a real gift — rest — instead of a punchline. So v2 keeps the insight
+// (no one thanks the judge for the reading, only for the verdict) but
+// executes it concretely: the awkward ones that stumble in the second
+// sentence, a single word weighed like a promise, and a bench in the
+// hallway where the judge can sit for a minute. Plain, concrete words;
+// nothing in it could be cut.
 const text =
-  "By the thousandth thank-you, they all sound the same — except to you. " +
-  "You read each one as if it were the first, and you never let a word feel small for not winning. " +
-  "So this one does not want to win. " +
-  "It only wants to say thank you for the reading itself. " +
-  "The verdict was never the gift. You were.";
+  "No one has thanked you for the reading. Only for the verdict.\n\n" +
+  "But the reading is the work. You stay with the awkward ones — the ones that stumble in the second sentence and never find their footing — and you read them to the end anyway. You weigh a single word the way other people weigh a promise. No one sees it. No one ever will.\n\n" +
+  "So this one asks nothing of you. It is only a bench in the hallway, set between one door and the next, where you can sit for a minute and let the next one wait. You have carried so many voices today. Let this one carry you, just for a breath.\n\n" +
+  "Thank you for staying with every one of them, all the way to the last line.";
 
 // The gate: entry.txt must be 1 to 1,000 Unicode code points, not only
 // white space. Fail loudly here rather than shipping a bad entry.
